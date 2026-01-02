@@ -1,1 +1,2 @@
-# DscBio_URL
+- Avatar (pfp) - Kirby 64 (Staff Roll)
+- Banner (Header) - [The Beekeeper ads(JP)](https://youtube.com/watch?v=rPIyZYFOQyQ), [野外で大量のオオスズメバチを焼くと...](https://youtube.com/watch?v=ACGUOivH3KA)
